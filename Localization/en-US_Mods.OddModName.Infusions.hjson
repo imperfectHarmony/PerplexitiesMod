@@ -1,0 +1,48 @@
+Grit: {
+	DisplayName: Infusion of Grit
+	Description:
+		'''
+		[c/FFE554:'Endure until the end and crumble']
+		[c/2BFF32:Increases attack speed and damage reduction as you fire]
+		[c/2BFF32:After not attacking for a brief period, heal equal to 5% of the damage dealt during Grit]
+		[c/2BFF32:This healing can restore up to 75% of your missing HP]
+		[c/D62020:Take ever increasing damage over time when firing]
+		[c/D62020:This damage can be lethal]
+		[c/D62020:The bonuses will rapidly deplete when not firing]
+		[i:963][c/D62020: Dodges are disabled while using this weapon]
+		[i:28][c/D62020: Healing potions cannot be used while using this weapon]
+		'''
+}
+
+Versatility: {
+	DisplayName: Infusion of Versatility
+	Description:
+		'''
+		[c/28A8BF:'Prepare for the worst and be disappointed']
+		[c/2BFF32:Grants a minor increase to most stats]
+		[c/2BFF32:This increase is more substantial on weapons]
+		[c/2BFF32:This includes an additional 5 armor penetration and 5% extra crit damage for weaponry and tools]
+		'''
+}
+
+Clarity: {
+	DisplayName: Infusion of Clarity
+	Description:
+		'''
+		[c/451680:'Some secrets are better left buried']
+		[c/2BFF32:Press to curse a target, removing their defense and damage reduction for 10 seconds]
+		[c/2BFF32:Cursed targets are heavily slowed and deal significantly less damage]
+		[c/D62020:You can use this once every 30 seconds]
+		[c/D62020:This weapon cannot deal critical hits]
+		'''
+}
+
+None: {
+	DisplayName: No Infusion
+	Description:
+		'''
+		[c/ABABAB:'Nothing ventured, nothing gained']
+		[c/ABABAB:This object has no infusion]
+		[c/ABABAB:Infusions can be procured from the Bioalchemist]
+		'''
+}

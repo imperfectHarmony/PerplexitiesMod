@@ -1,0 +1,172 @@
+Achievements: {
+	ValuedBenefactor: {
+		Description: Give the Bioalchemist the facilities he deserves.
+		FriendlyName: Valued Benefactor
+	}
+
+	NotSoValued: {
+		Description: Put a load of crap in the Bioalchemist's house.
+		FriendlyName: Not So Valued
+	}
+}
+
+Projectiles: {
+	UNBEATABLEMicProjectile.DisplayName: Beaten Microphone
+	TwotapSlug.DisplayName: Incendiary Slug
+	TwotapGrenade.DisplayName: Primer Grenade
+	VolatileVitalityExplosion.DisplayName: Vitality Explosion
+	CopperLightningProjectile.DisplayName: Copper Zap
+	ChildShearProjectile.DisplayName: Clairvoyant Glaive
+	MasterShearProjectile.DisplayName: Clairvoyant Glaive
+	UNBEATABLELightningProjectile.DisplayName: Chain Lightning
+	ShockProdChainLightningNoRecursion.DisplayName: Chain Lightning
+	ShockProdChainLightning.DisplayName: Chain Lightning
+	SilverSeeker.DisplayName: Silver Seeker
+	TinBarrier.DisplayName: Tin Barrier
+	TinShard.DisplayName: Tin Shard
+	TinSword.DisplayName: Tin Sword
+	LeadDownslamProjectile.DisplayName: Lead Downslam Projectile
+	PlatinumSmite.DisplayName: Platinum Smite
+	BurnishedRapierProjectile.DisplayName: Burnished Rapier Projectile
+	BurnishedRapierLungeProjectile.DisplayName: Burnished Rapier Lunge Projectile
+}
+
+DeathReasons: {
+	Grit1: "{0} pushed themselves too far."
+	Grit2: "{0} couldn't endure the pain."
+	Grit3: "{0} experienced a skill issue."
+	Grit4: "{0} withered into nothing."
+	VolatileVitality1: "{0}'s arteries detonated."
+	VolatileVitality2: The enthusiasm was too much for {0}
+	VolatileVitality3: "{0} experienced an explosive exsanguination."
+	VolatileVitality4: "{0}'s heart leapt out of their chest."
+	ChemicalBurn1: "{0} melted into an unrecognisable slurry."
+	ChemicalBurn2: The periodic table was too much for {0}'s constitution.
+	ChemicalBurn3: Unfeeling chemistry snuffed out {0}'s life.
+	ChemicalBurn4: The laws of physics dictated {0}'s demise.
+}
+
+Keybinds: {
+	InfuseGrit.DisplayName: Infuse Grit
+	InfuseVersatility.DisplayName: Infuse Versatility
+	ClearInfuse.DisplayName: Clear Infuse
+	ClarityCurse.DisplayName: Curse Clarity
+	InfuseClarity.DisplayName: Infuse Clarity
+}
+
+NPCs: {
+	Bioalchemist: {
+		DisplayName: Bioalchemist
+
+		TownNPCMood: {
+			LoveBiome: As far as places to live go, {BiomeName} is pretty nice.
+			LikeBiome: I can work well in {BiomeName}.
+			DislikeBiome: Not sure I like the atmosphere in {BiomeName}.
+			HateBiome: "{BiomeName} is, um, awfully... nevermind. It's nothing."
+			LoveNPC: "{NPCName} is... really nice, don't you think?"
+			LikeNPC: "{NPCName}'s alright. It's nice having someone like that around."
+			DislikeNPC: I don't really know what to make of {NPCName}. We tend to stay out of each other's way.
+			HateNPC: "{NPCName}? I... can we talk about something else?"
+			Content: I can't say I've been much better.
+			NoHome: I'd like to have a house, personally, if that's not a terrible hindrance.
+			FarFromHome: Jeez, I really wandered far off, didn't I?
+			LoveSpace: Lots of empty space to fill with my equipment, just how I like it.
+			DislikeCrowded: It's a little noisy... huh? Oh, no need to trouble yourself.
+			HateCrowded: I'm already an introvert, and this... this really isn't my style.
+			LoveNPC_Steampunker: "{NPCName} is fascinating. I could listen to her talk about machines all day."
+			LikeNPC_GoblinTinkerer: "{NPCName} is useful to have around. My equipment would fall apart without them."
+			DislikeNPC_ArmsDealer: I don't dislike {NPCName} personally. I just wish he'd stop solving everything with gunpowder.
+			HateNPC_Demolitionist: Could we please keep {NPCName} away from my equipment?
+			LikeNPC_BestiaryGirl: "{NPCName} knows an awful lot about the local wildlife. I find that rather useful."
+			DislikeNPC_PartyGirl: "{NPCName} is perfectly pleasant. From a considerable distance."
+			HateNPC_Wizard: I don't trust {NPCName}. 'Because magic' is not a satisfactory scientific explanation.
+			LoveNPC_Dryad: "{NPCName} understands nature in ways I could never hope to. I find that rather reassuring."
+			LikeNPC_Princess: "{NPCName} is a princess? Impressive... of what, exactly?"
+			Princess_LovesNPC: "{NPCName} is a little shy. Nice to talk to, though."
+		}
+
+		DeathMessage: "{0} has fled!"
+		DeathMessageAlt: "{0} vacated the area post-haste."
+	}
+}
+
+Bestiary.Bioalchemist_1: A shy but talented alchemist specializing in unethical biological concoctions. The only thing more ambiguous than their homeland is their gender.
+
+GameTips: {
+	Bioalchemist1: The Bioalchemist needs specialized equipment to provide the best results.
+	Bioalchemist2: Some potions taste terrible because they're supposed to.
+	Bioalchemist3: If a potion starts glowing, that's not necessarily a problem.
+	Bioalchemist4: The Bioalchemist's concoctions are not always beneficial. This is generally considered part of the experience.
+	Bioalchemist5: Photosynesthesia has effects that vary with the time of day.
+	BioalchemistLore1: The Bioalchemist has brought very little from his homeland with him. He seems happier that way.
+	BioalchemistLore2: The Bioalchemist specializes in concoctions. He is reluctant to explain where he learned the trade.
+}
+
+SetBonus: {
+	Copper:
+		'''
+
+		Critical hits cause [c/42DAF5:chain lightning] to damage enemies
+		[c/42DAF5:Chain lightning] can critically strike, but cannot summon additional lightning
+		Lightning damage scales with the damage of the triggering hit
+		'''
+	Tin:
+		'''
+
+		Dealing damage spawns up to three [c/DEAB52:ancient swords] that revolve around you
+		These swords deal contact damage and knockback
+		Being struck consumes a sword to halve the damage taken
+		'''
+	Iron:
+		'''
+
+		Striking enemies grants [c/4F473C:Galvanized] for up to ten seconds
+		[c/4F473C:Galvanized] increases your damage, critical strike chance and movement stats
+		Its bonuses decrease as its duration expires
+		'''
+	Lead:
+		'''
+
+		Immune to fall damage
+		Double tap Down to slam into the ground and create a [c/393B3D:damaging shockwave]
+		While downslamming, damage taken is reduced and knockback is nullified
+		'''
+	Silver:
+		'''
+
+		Damaging hits can fire up to three [c/D8E2E3:silver seekers] at struck enemies
+		[c/D8E2E3:Silver seekers] home in on their target
+		The number of [c/D8E2E3:silver seekers] spawned depends on the damage dealt
+		'''
+	Tungsten:
+		'''
+
+		Gain [c/BCDBB6:temporary defense] over time, up to twice your base defense
+		Taking damage reduces your [c/BCDBB6:temporary defense]
+		[c/BCDBB6:Temporary defense] regenerates while you are not being hit
+		'''
+	Gold:
+		'''
+
+		Increased movement speed and acceleration
+		Allows the ability to [c/F0B52E:ram dash]
+		This dash can [c/F0B52E:ram] through enemies without taking damage
+		'''
+	Platinum:
+		'''
+
+		Periodically [c/C4E2FF:smite] enemies and heal a small amount
+		[c/C4E2FF:Smites] increase the damage taken by struck enemies
+		Damage dealt to [c/C4E2FF:smited] enemies reduces the time until the next [c/C4E2FF:smite]
+		'''
+}
+
+CommonItemTooltip: {
+	PercentIncreasedDamageReduction: "{0}% damage reduction"
+	PercentIncreasedAttackSpeed: Increases attack speed by {0}%
+	CopperCrit: "{$CommonItemTooltip.PercentIncreasedCritChance}"
+	TinDR: "{$CommonItemTooltip.ReducesDamageTakenByPercent}"
+	SilverDamage: "{$CommonItemTooltip.PercentIncreasedDamage}"
+	IronAttackSpeed: "{$OddModName.CommonItemTooltip.PercentIncreasedAttackSpeed}"
+	GoldMovementSpeed: "{$CommonItemTooltip.PercentIncreasedMovementSpeed}"
+}

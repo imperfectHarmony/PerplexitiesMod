@@ -1,0 +1,69 @@
+WeaponsConfig: {
+	UNBEATABLE: {
+		Label: Beaten Microphone
+		Tooltip: Configure the Beaten Microphone's settings
+	}
+
+	Tooltip: ""
+}
+
+UNBEATABLEConfig: {
+	ShowBeatText: {
+		Tooltip: Display "BEAT!" when a new bar begins
+		Label: Show Beat Text
+	}
+
+	PlayTimingSounds: {
+		Tooltip: Play sounds to provide feedback on your timing
+		Label: Play Timing Sounds
+	}
+
+	ShowTimingText: {
+		Tooltip: Display timing judgements as you play
+		Label: Show Timing Text
+	}
+
+	Tooltip: ""
+}
+
+OddModClientConfig: {
+	DisplayName: Client Configuration Options
+
+	Weapons: {
+		Label: Weapons
+		Tooltip: Configure weapon-related settings
+	}
+}
+
+OddModServerConfig: {
+	DisplayName: Server Configuration Options
+
+	QoL: {
+		Label: Quality of Life
+		Tooltip: Configure quality-of-life changes
+	}
+}
+
+QoLConfig: {
+	Tooltip: ""
+
+	EnableExtraRecipes: {
+		Label: Enable Extra Recipes
+		Tooltip: Enable additional recipes for rare or difficult-to-obtain weapons, accessories, and tools
+	}
+
+	EnableShimmerExtraRecipes: {
+		Label: Enable Shimmer Recipes
+		Tooltip: Enable additional Shimmer transmutations
+	}
+
+	EnableItemChanges: {
+		Label: Enable Item Changes
+		Tooltip: Enable changes to vanilla item stats and behaviour
+	}
+
+	EnableArmorChanges: {
+		Label: Enable Armor Changes
+		Tooltip: Enable changes to vanilla armor sets and set bonuses
+	}
+}

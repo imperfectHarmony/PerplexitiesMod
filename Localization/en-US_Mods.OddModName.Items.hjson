@@ -1,0 +1,160 @@
+// ====================
+// Accessories
+// ====================
+
+HunterSigil: {
+	DisplayName: Hunter's Sigil
+	Tooltip:
+		'''
+		A sigil often worn by monster hunters, thought to bring good fortune
+		{$CommonItemTooltip.PercentIncreasedMeleeDamageCritChance}
+		{$CommonItemTooltip.PercentIncreasedMeleeSpeed}
+		Increases melee armor penetration by {3}
+		'''
+}
+
+ShockProd: {
+	DisplayName: Shock Prod
+	Tooltip:
+		'''
+		[c/00FFFF:'Shock! Shockshockshockshockshock-']
+		{$CommonItemTooltip.PercentIncreasedCritChance}
+		Every five seconds, critical strikes create chain lightning to electrify up to four enemies
+		The lightning can critically strike to summon additional bolts
+		'''
+}
+
+SableMagazine: {
+	DisplayName: Sable Magazine
+	Tooltip:
+		'''
+		[c/00FFFF:'Thirty pieces of silver was enough to seal his fate']
+		{$CommonItemTooltip.PercentIncreasedDamage}
+		Every seven seconds, damaging hits spawn a volley of homing silver seekers
+		Silver seekers can pass through blocks
+		'''
+}
+
+// ====================
+// Weapons
+// ====================
+
+Twotap: {
+	DisplayName: Law's Longarm
+	Tooltip:
+		'''
+		[c/00FFFF:'Rebel, rebel!']
+		33% chance to save ammo
+		Converts Musket Balls into specialized ammunition
+		<left> to fire a tight spread of three incendiary armor-piercing slugs
+		<right> to fire a larger spread of high-velocity shotgun pellets
+		'''
+}
+
+HunterShears: {
+	DisplayName: Glaives of the Clairvoyant
+	Tooltip:
+		'''
+		[c/00FFFF:'I'm always two steps ahead']
+		<left> to perform a slow three strike combo with both glaives
+		The third strike is a crushing snap has increased armor penetration and guarantees a critical strike
+		This weapon can execute enemies at low health, sending the user into a frenzy
+		<right> to lunge towards the cursor and perform a snapping attack
+		'''
+}
+
+UNBEATABLEMic: {
+	DisplayName: Beaten Mic
+	Tooltip:
+		'''
+		[c/00FFFF:'TN: Technically it should only be written in all caps or no caps']
+		Throws out up to three spinning microphones that electrify enemies with chain lightning
+		Stationary microphones provide increased magic damage to nearby allies
+		<right> to recall all microphones
+		'''
+}
+
+BurnishedRapier: {
+	DisplayName: Burnished Rapier
+	Tooltip:
+		'''
+		[c/00FFFF: 'Hitbox is far too wide']
+		Charge a piercing infernal strike that will rebound off of enemies
+		Striking an enemy allows you to lunge again
+		'''
+}
+
+// ====================
+// Consumables
+// ====================
+UnstableConcoctionPotion: {
+	DisplayName: Dubious Draught
+	Tooltip: ""
+
+	Description: {
+		Unstable: A brew of questionable efficacy that remains stable for the time being
+		Tainted: A noxious compound that is rapidly denaturing
+		Terrible: A fetid, abominable sludge that has completely decomposed
+	}
+
+	EffectsHeader: Consumption grants:
+	Stability:
+		'''
+		This draught looks and smells questionable...
+		Stable for: {0}
+		'''
+	NextDenaturation:
+		'''
+		The mixture has begun to denature
+		Next effect lost in: {0}
+		'''
+	FullyDenatured: Drinking this would probably kill you
+}
+
+GritCatalyst: {
+	DisplayName: Durable Catalyst
+	Tooltip: Holding this in the palm of your hand, you feel your vitality draining away
+}
+
+VersatileCatalyst: {
+	DisplayName: Amorphous Catalyst
+	Tooltip: It squirms and shifts in an attempt to escape your grasp, rapidly changing shape and size
+}
+
+// ====================
+// Materials
+// ====================
+
+PetrolithicShard: {
+	DisplayName: Petrolithic Shard
+	Tooltip:
+		'''
+		Vitrified earth, twisted into an unrecognisable form
+		Once part of a greater whole
+		'''
+}
+
+AridChitin: {
+	DisplayName: Arid Chitin
+	Tooltip: Fibrous, dessicated chitin, ripped from an arid insectoid exoskeleton
+}
+
+BoneShards: {
+	DisplayName: Bone Shards
+	Tooltip: Buckled remnants of undead bone, already crumbling
+}
+
+FrostwornScraps: {
+	DisplayName: Frostworn Scraps
+	Tooltip: Decimated rimy slag bitten by frost, razor sharp and freezing
+}
+
+InfernalDetritus: {
+	DisplayName: Infernal Detritus
+	Tooltip: Charred remains of long desecrated hellish constructs, reduced to ash
+}
+
+OvergrownMush: {
+	DisplayName: Overgrown Mush
+	Tooltip: Unrecognisable fungal matter, overgrown to bursting with vitality
+}

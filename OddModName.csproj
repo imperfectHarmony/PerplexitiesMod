@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<!-- Import tModLoader mod properties -->
+	<Import Project="..\tModLoader.targets" />
+
+	<!-- General -->
+	<PropertyGroup>
+		
+	</PropertyGroup>
+	<ItemGroup>
+	  <AdditionalFiles Remove="Localization\en-US_Mods.OddModName.Buffs.hjson" />
+	</ItemGroup>
+	<ItemGroup>
+	  <EditorConfigFiles Remove="C:\Users\thebe\Documents\My Games\Terraria\tModLoader\ModSources\OddModName\.editorconfig" />
+	</ItemGroup>
+	<ItemGroup>
+	  <None Include="C:\Users\thebe\Documents\My Games\Terraria\tModLoader\ModSources\OddModName\.editorconfig" />
+	</ItemGroup>
+	<ItemGroup>
+	  <Folder Include="Content\Projectiles\Weapons\Summon\" />
+	</ItemGroup>
+
+	<!-- References -->
+
+</Project>

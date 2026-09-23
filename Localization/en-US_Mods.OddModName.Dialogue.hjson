@@ -1,0 +1,168 @@
+Bioalchemist: {
+	StandardDialogue1: I do hope you aren't taking too many potions. Side effects run rampant if improperly brewed... oh, not that I doubt your prowess.
+	StandardDialogue2: In my homeland, we used to have hunters who would fight back the night terrors with silver and steel.
+	StandardDialogue3: Hi, benefactor! Don't suppose you fancy sampling any of my latest concoctions? I promise I've managed to weed out the side effects!
+	StandardDialogue4: Keep an eye out for any interesting materials, okay?
+	StandardDialogue5: I had a thought about naming one of my concoctions after you. Don't worry, it's a compliment. I think.
+	StandardDialogue6: Do you ever wonder what your blood type is? ...Sorry. That was a strange thing to ask.
+	StandardDialogue7: I find it easier to work when it's quiet. Unfortunately, most things that need killing are rather loud.
+	StandardDialogue8: I've been told my handwriting is difficult to read. I prefer to think of it as an effective security measure.
+	StandardDialogue9: Please don't touch anything on my workbench. Especially if it's moving.
+	StandardDialogue10: I've learned that "probably harmless" is not an acceptable standard for medical research.
+	StandardDialogue11: Sometimes I miss home. Then I remember what we used to eat there.
+	StandardDialogue12: I could explain what this reagent does, but I suspect you'd rather keep your lungs.
+	MiffedDialogue1: I... I'm getting really tired of losing my glasses in the dirt every time an 'accident' happens.
+	MiffedDialogue2: Do you have any idea how much sulfur costs these days? My smoke bomb budget is completely blown.
+	MiffedDialogue3: You know, benefactor... most landlords don't repeatedly startle their tenants into fleeing for their lives.
+	MiffedDialogue4: My ears have been ringing since earlier. I wonder why that could possibly be?
+	MiffedDialogue5: I've started keeping my smoke bombs in my front pocket. Purely for efficiency, of course.
+	MiffedDialogue6: Was that swung at me intentionally, or are your arms just naturally erratic?
+	MiffedDialogue7: I had to sweep up three shattered beaker sets today. Three!
+	MiffedDialogue8: Could you perhaps practice your... sword technique... somewhere further down the road?
+	MiffedDialogue9: My heart rate hasn't dropped below 120 since I moved into this house.
+	MiffedDialogue10: I am trying very hard to remain professional right now.
+	MiffedDialogue11: Every time you walk in, my instincts tell me to drop a smoke bomb and run.
+	MiffedDialogue12: I'm keeping a tab of all the equipment I've dropped today. It is not cheap.
+	ScaredDialogue1: This place is a death trap! A giant eye almost carried me off yesterday!
+	ScaredDialogue2: Note to self: double-check housing safety regulations. The local fauna is absurdly aggressive.
+	ScaredDialogue3: I heard something scratching at the walls last night. It definitely wasn't a squirrel.
+	ScaredDialogue4: Is it normal for the wildlife here to possess a personal vendetta against science?
+	ScaredDialogue5: I dropped two full bottles of Petrolithic Shards fleeing from a slime. A SLIME.
+	ScaredDialogue6: My lab coat is covered in swamp mud. I hate it here.
+	ScaredDialogue7: Do the monsters out there ever sleep? Because I certainly don't get to.
+	ScaredDialogue8: I spent three hours hiding in a dirt pit yesterday. It was not my best work.
+	ScaredDialogue9: I'm reconsidering my field research entirely. Books are much safer.
+	ScaredDialogue10: Did you hear that growl?! Oh... it was just my stomach. But still!
+	ScaredDialogue11: Every shadow in this forest looks like a giant flying mouth to me now.
+	ScaredDialogue12: I need higher walls. And a moat. Can we build a moat?
+	IrritatedDialogue1: Oh, look. My favorite 'accidental' hazard is back. What weapon are we testing today?
+	IrritatedDialogue2: I've started wearing three layers of leather padding under my coat. Don't think I don't see you.
+	IrritatedDialogue3: Great. You're here. Let me just open my smoke pouch preemptively.
+	IrritatedDialogue4: I've replaced my glasses seven times this week. Seven!
+	IrritatedDialogue5: If you swing that thing near my potion rack again, I am going to throw acid at your boots.
+	IrritatedDialogue6: Are you trying to drive me away, or are you just remarkably bad at being careful?
+	IrritatedDialogue7: My back hurts, my ears are ringing, and I smell like burnt saltpeter. What do you want?
+	IrritatedDialogue8: I have a list of all your 'accidents.' It's four feet long.
+	IrritatedDialogue9: Do not step any closer. I mean it. I have three flashbangs primed.
+	IrritatedDialogue10: I used to be a respected researcher. Now I'm a professional target.
+	IrritatedDialogue11: I'm charging you extra for emotional distress next time.
+	IrritatedDialogue12: Can you speak quickly? I'm currently setting up my escape route.
+	PanickedDialogue1: THE SKY WAS RED YESTERDAY! WHY WAS THE SKY RED?!
+	PanickedDialogue2: I can't take this anymore! The ground shakes, things explode, giant worms eat the dirt!
+	PanickedDialogue3: I haven't slept in four days. Every time I close my eyes, I hear screaming!
+	PanickedDialogue4: THE TREES! WHY ARE THE TREES SPARKLY NOW?! WHAT DID YOU DO?!
+	PanickedDialogue5: I'm out of smoke bombs! I'm using flour bags! FLOUR BAGS!
+	PanickedDialogue6: Everything is trying to kill me! The slimes, the zombies, the GEOGRAPHY!
+	PanickedDialogue7: I'm packing my bags! I'm leaving! ...As soon as I figure out where is safe!
+	PanickedDialogue8: Did you see that giant laser beam?! Tell me you saw the giant laser beam!
+	PanickedDialogue9: My hands won't stop shaking! I can't even hold a pipette!
+	PanickedDialogue10: NATURE IS OUT TO GET ME! SCIENCE HAS FAILED!
+	PanickedDialogue11: Don't touch me! Don't look at me! I'm a ghost! You can't see me!
+	PanickedDialogue12: I am two loud noises away from jumping out the window!
+	ParanoidDialogue1: I know what you're doing. You're working with the night terrors, aren't you?!
+	ParanoidDialogue2: The walls have eyes. The trees have eyes. Even my flasks are looking at me funny.
+	ParanoidDialogue3: Who paid you?! Was it the old doctors back home?! I TOLD THEM MY FORMULAS ARE MINE!
+	ParanoidDialogue4: I've booby-trapped the floorboards. Step carefully, 'benefactor.'
+	ParanoidDialogue5: Are you real, or am I hallucinating from chemical inhalation again?
+	ParanoidDialogue6: Don't blink. That's when the boulders fall. THAT'S WHEN THEY FALL.
+	ParanoidDialogue7: I've laced my coat with gunpowder. If I go down, we ALL go down!
+	ParanoidDialogue8: You're not slick. I see the lava traps you're building outside my house.
+	ParanoidDialogue9: Whisper your business! The birds are listening!
+	ParanoidDialogue10: I haven't taken off my goggles in three weeks. They can't blind me if I'm already protected!
+	ParanoidDialogue11: Everything is a trigger plate. EVERYTHING.
+	ParanoidDialogue12: I'm watching you. And I'm watching the door. And I'm watching the ceiling.
+	IrateDialogue1: Should I just drop the smoke bomb right now and save us both the trouble?!
+	IrateDialogue2: I SWEAR, IF YOU 'ACCIDENTALLY' HIT ME ONE MORE TIME...
+	IrateDialogue3: What do you WANT?! My loot?! MY LIFE?! MY SANITY?! YOU'VE TAKEN ALL THREE!
+	IrateDialogue4: I am going to mix hydrochloric acid into your health potions.
+	IrateDialogue5: GET OUT OF MY LAB! LEAVE ME ALONE!
+	IrateDialogue6: I am NOT your personal pinata! STOP HITTING ME!
+	IrateDialogue7: I hope your sword rusts! I hope your armor gets eaten by moths!
+	IrateDialogue8: You are the worst benefactor I have ever had!
+	IrateDialogue9: I'm not dropping any Petrolithic Shards today! All you get is MY UNBRIDLED HATRED!
+	IrateDialogue10: Look at me! I am a shell of a man! ARE YOU HAPPY NOW?!
+	IrateDialogue11: Next time I flee, I'm dropping a live grenade instead of a smoke bomb!
+	IrateDialogue12: DO NOT TALK TO ME!
+	RareDialogue1: Why is it called bacon and cookies if you cook bacon and bake cookies... oh, sorry. Thinking out loud.
+	RareDialogue2: Have you seen my Gender Change Potions? H-huh? Why? No reason... I, uhm...
+	RareDialogue3: Do fish know they're wet?
+	RareDialogue4: Have you ever noticed that skeletons don't seem particularly concerned about being skeletons?
+	RareDialogue5: Sorry. That was an inappropriate breakfast thought.
+	RareDialogue6: I wonder if slimes have organs. ...Please don't encourage me.
+	RareDialogue7: If a vampire bites a werewolf, which one gets the disease?
+	RareDialogue8: I've never understood why mushrooms are considered plants. They're much more interesting than plants.
+	ShyDialogue1: I was going to ask you something, but... nevermind.
+	ShyDialogue2: Could I ask you a personal question? ...Actually, no. Sorry.
+	ShyDialogue3: I think I may have figured out what makes you... No. Nevermind.
+	ShyDialogue4: You look different today. Not bad different! I mean you look fine. Sorry.
+	ShyDialogue5: I had a compliment prepared, but now that you're looking at me I've forgotten it.
+	HomelandDialogue1: Where I'm from, people used to keep their doors locked at night. Not for thieves.
+	HomelandDialogue2: I haven't seen a proper moonlit marsh in years. ...Actually, perhaps that's for the best.
+	HomelandDialogue3: I wonder if the old forests are still there. Probably not. Things had a habit of burning down.
+	HomelandDialogue4: We didn't have much access to bottled water. We had... other methods.
+	HomelandDialogue5: The local doctors were very good. The patients were less enthusiastic.
+	PlayerDialogue1: You know, you're surprisingly comfortable around dangerous chemicals.
+	PlayerDialogue2: You keep bringing me fascinating materials. Do you ever wonder where they come from?
+	PlayerDialogue3: I appreciate you stopping by. Even if you do tend to arrive covered in monster blood.
+	PlayerDialogue4: You've been very helpful. I should probably stop calling you "benefactor." ...No. I like benefactor.
+	PlayerDialogue5: If you find anything with unusual biological properties, bring it to me. Preferably before consuming it.
+	PlayerDialogue6: You haven't accidentally developed any new organs recently, have you?
+	PlayerDialogue7: I'd offer you some tea, but I'm not entirely certain which jar contains the tea.
+	TalkALot: I appreciate the attention, but I think we both have stuff to do.
+	AlchemyTableDialogue1: Glad to see I have a proper workstation. You would not believe what I have to make do with on the road...
+	AlchemyTableDialogue2: This is much better. I can finally stop balancing my equipment on crates.
+	AlchemyTableDialogue3: Oh, you've given me an Alchemy Table. Thank you! ...I may have been working on the floor before.
+	AlchemyTableDialogue4: Now this is a proper workstation. Don't worry, I'll try not to stain it.
+	AlchemyTableDialogue5: With equipment like this, I might actually be able to finish some of my safer experiments.
+	BottleDialogue1: A bottle? Uhm... I guess I can work with this. Thanks.
+	BottleDialogue2: A bottle is better than nothing. I once had to brew a tonic in a boot.
+	BottleDialogue3: It's not ideal, but it'll do. I've worked with worse.
+	BottleDialogue4: A bottle! Wonderful. ...Well, "wonderful" may be overstating it.
+	BottleDialogue5: At least I've got something to work with now.
+	PoopDialogue1: I may have grown up on a farm, but this is just unsanitary.
+	PoopDialogue2: Please don't tell me that's my workstation.
+	PoopDialogue3: I refuse to believe you put that there deliberately.
+	PoopDialogue4: I've worked with some questionable reagents. That is not one of them.
+	PoopDialogue5: No. Absolutely not.
+	PoopDialogue6: ...I'm going to pretend I didn't see that.
+	PoopDialogue7: I've changed my mind. I don't need a workstation.
+	PoopDialogue8: I suppose it is technically organic matter.
+	PoopDialogue9: Is that meant to be a joke?
+	PoopDialogueRare1: 1v1 me irl
+	PotionDialogue1: I can make something that increases your luck. I cannot make something that increases your judgement.
+	PotionDialogue2: Gender Change Potions are among my most reliable recipes. Don't ask how I tested them.
+	PotionDialogue3: Potion of Return? Very useful. Terrible for long-distance experiments.
+	PotionDialogue4: Never drink an unidentified potion. I learned that one the hard way.
+	PotionDialogue5: Some potions taste terrible because they're supposed to. Others taste terrible because I haven't fixed them yet.
+	PotionDialogue6: The bitterness means it's working. Usually.
+	PotionDialogue7: If a potion starts glowing, that's not necessarily a problem.
+	PotionDialogue8: The Luck Potion is perfectly safe. The definition of "safe" is rather flexible, though.
+	ConcoctionProvided: There. Drink that soon, please, else it'll start to stink.
+	ConcoctionProvidedStressed: Alright, alright, just be quick about it!
+	ConcoctDialogueExhausted: Sorry, benefactor, I'm all out of stock. Come back tomorrow and I might have a new batch to test.
+	ConcoctDialogueExhaustedStressed: I... I don't have any more concoctions to test. Please, just leave me alone for a while.
+	EscapeText1: Eek!
+	EscapeText2: S-sorry! Gotta go!
+	EscapeText3: I wasn't ready for this!
+	EscapeText4: You have this covered, right?
+	EscapeText5: Nope!
+	EscapeText6: Not dealing with this!
+	EscapeText7: Why is it always me?!
+	EscapeText8: I'm leaving!
+	EscapeText9: DON'T FOLLOW ME!
+	EscapeText10: I NEED A NEW HOUSE!
+	EscapeText11: FUCK OFF!
+	EscapeText12: I KNEW THIS WOULD HAPPEN!
+	PartyGirlDialogue: Can you please tell {0} to... I don't know, turn down the volume? My reagents don't like the ruckus.
+	DryadDialogue: Is it rude to ask {0} about... well, anatomy? N- not in that way! Don't look at me like that!
+	SteampunkerDialogue: I don't understand half of what {0} builds, but I find myself wanting to understand all of it.
+	WitchDoctorDialogue: "{0} knows an awful lot about natural remedies. I know an awful lot about unnatural ones. Perhaps we should collaborate."
+	GoblinTinkererDialogue: I'm quite fond of {0}. They keep my equipment from falling apart, which is rather important... if only they weren't so stingy.
+	GuideDialogue: "{0} knows an awful lot about this place. I've been meaning to ask him where half these creatures came from."
+	ArmsDealerDialogue: I don't dislike {0} personally. I simply wish he'd stop solving every problem with gunpowder.
+	DemolitionistDialogue: Could we please keep {0} away from my equipment? Explosions are generally considered detrimental to laboratory work.
+	WizardDialogue: I don't trust {0}. He keeps insisting that some things simply "work because they're magic." That's not an explanation.
+	NurseDialogue: I suppose I should be grateful to {0}. I just wish she'd stop asking what I've been testing.
+	CyborgDialogue: I'm not sure what to make of {0}. Half of him is biology, the other half is... whatever that is.
+	BestiaryGirlDialogue: I've been experimenting with wolfsbane to try and help {0}. Results have been... mixed.
+}

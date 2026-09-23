@@ -1,0 +1,89 @@
+FrenziedDamageBuff: {
+	Description: Overflowing with the thrill of combat
+	DisplayName: Frenzied
+}
+
+MetabolicCrash: {
+	DisplayName: Metabolic Crash
+	Description: Your metabolism has abruptly remembered that this was a terrible idea
+}
+
+ConditionedPolyphagia: {
+	DisplayName: Conditioned Polyphagia
+	Description: Your appetite has become impossible to satisfy
+}
+
+MetabolicSurge: {
+	DisplayName: Metabolic Surge
+	Description: Your body is temporarily operating far beyond its limits
+}
+
+ClarityCursed: {
+	DisplayName: Curse of Clarity
+	Description: Cursed by something that should not exist
+}
+
+AdrenalInjectionBuff: {
+	DisplayName: Adrenal Injection
+	Description: Your body has forgotten what the concept of restraint means
+}
+
+FortifiedCarapaceBuff: {
+	DisplayName: Fortified Carapace
+	Description: Your skin has become unnaturally dense, weighing your entire body down
+}
+
+AdrenalInjectionCrash: {
+	DisplayName: Adrenal Collapse
+	Description: Your body has suddenly remembered
+}
+
+PhotosynesthesiaBuff: {
+	DisplayName: Photosynesthesia
+	Description: The light tastes like ambrosia
+}
+
+SecondWind: {
+	DisplayName: Second Wind
+	Description: A second wind empowers you
+}
+
+VolatileVitality: {
+	DisplayName: Volatile Vitality
+	Description: Your blood is extremely enthusiastic
+}
+
+ChemicalBurnDebuff: {
+	Description: You'd cauterize these wounds, but they're inflamed enough
+	DisplayName: Chemical Burn
+}
+
+NeuralApathyDebuff: {
+	Description: Your skills have weakened
+	DisplayName: Neural Apathy
+}
+
+UNBEATABLEMicBuff: {
+	Description: Increased magic damage and critical strike chance
+	DisplayName: Jamming Out
+}
+
+EnhancedElectrifiedDebuff: {
+	Description: Static electricity cascades through you
+	DisplayName: Electrifying
+}
+
+GalvanizedBuff: {
+	Description: Your resolve has been tempered into strength
+	DisplayName: Galvanized
+}
+
+ChemicalScaldingDebuff: {
+	Description: Your body convulses in agony, as if the slightest touch could set it aflame
+	DisplayName: Chemical Scalding
+}
+
+ExposedDebuff: {
+	Description: Laid bare for the world to see
+	DisplayName: Exposed
+}
