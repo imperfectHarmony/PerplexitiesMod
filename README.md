@@ -23,10 +23,8 @@ Multiplayer functionality is untested. Use at your own risk.
 
 ### Notice
 
-This repository contains the source code and project files for Perplexities Mod.
-
-The project was developed using C# and tModLoader, with Visual Studio used for development and compilation.
-
+This repository contains the source code and project files for Perplexities Mod.  
+The project was developed using C# and tModLoader, with Visual Studio used for development and compilation.  
 This is a personal project and is not currently distributed as a standalone release.
 
 ### Building
