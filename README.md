@@ -1,23 +1,32 @@
-## perplexities mod
-frankly, nobody really knows what this mod is for.  
-~~that's a lie. i do~~  
-it's just a buncha random stuff.  
+## Perplexities Mod
+Frankly, nobody really knows what this mod is for.
+~~That's a lie. I do.~~
+It's just a bunch of random stuff.
 
-anyways, what does this mod add?  
+### Content
 
-
-- A new NPC, the Bioalchemist
-- Infusions, new modifiers for your weapons, armour and accessories
-- New weapons. Barely. There's like, three of them. Maybe four.
-- ~~Bosses~~ maybe someday
-- A very dubious consumable, you might even consider it weird
-- Obnoxious tooltips that you will probably dislike
-- New materials to clog your inventory with!
-- This is untested in multiplayer, I'm pretty sure it will explode.
-- Config options that may or may not do anything.
-
+- A new NPC, the **Bioalchemist.**
+- **Infusions,** new modifiers applicable to weapons, armour and accessories.
+- A handful of **new weapons.**
+- A **dubious consumable item.**
+- **Obnoxious tooltips** that you will probably dislike
+- **New materials** to clog your inventory with!
+- **Config options** that may or may not do anything.
+- **Bosses?** Maybe someday.
 
 > "This mod really sucks. Don't download it."  
 > \- quali-chie of life
 
-This mod does not contain eldritch horrors. yet.
+### Compatibility
+
+Multiplayer functionality is untested. Use at your own risk.
+
+### Installation
+
+TBD
+
+### Development Status
+
+This is an experimental personal project. Features may be incomplete, unbalanced or subject to change.  
+This mod does not contain eldritch horrors.  
+Yet.  
