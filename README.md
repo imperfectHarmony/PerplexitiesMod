@@ -21,9 +21,17 @@ It's just a bunch of random stuff.
 
 Multiplayer functionality is untested. Use at your own risk.
 
-### Installation
+### Notice
 
-TBD
+This repository contains the source code and project files for Perplexities Mod.
+
+The project was developed using C# and tModLoader, with Visual Studio used for development and compilation.
+
+This is a personal project and is not currently distributed as a standalone release.
+
+### Building
+
+The project is intended to be opened and built using Visual Studio with the appropriate tModLoader development environment installed.
 
 ### Development Status
 
